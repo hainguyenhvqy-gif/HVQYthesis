@@ -1,4 +1,4 @@
-# HVQYthesis — Skill chuẩn hóa Luận văn & Đề cương theo quy định Học viện Quân y
+# hvqythesis — Skill chuẩn hóa Luận văn & Đề cương theo quy định Học viện Quân y
 
 Skill dành cho AI Agent (Antigravity, Claude Code, Codex, Gemini CLI...) hỗ trợ **soạn thảo, khởi tạo tệp Word (`.docx`) chuẩn, thẩm định hình thức, kiểm tra trích dẫn/Tài liệu tham khảo** và **kiểm tra bố cục trực tiếp trên Microsoft Word** theo **Phụ lục V (Hình thức luận văn BSNT)** và **Phụ lục IV (Đơn đăng ký dự thi BSNT)** ban hành kèm Quyết định ngày 08/8/2016 của Giám đốc Học viện Quân y.
 
@@ -19,7 +19,7 @@ Skill dành cho AI Agent (Antigravity, Claude Code, Codex, Gemini CLI...) hỗ t
 ## Cấu trúc thư mục
 
 ```text
-HVQYthesis/
+hvqythesis/
 ├── SKILL.md                           # Tệp hướng dẫn kích hoạt và quy trình của skill
 ├── README.md                          # Tài liệu cài đặt & sử dụng
 ├── .gitignore
@@ -46,11 +46,12 @@ HVQYthesis/
 
 ## Cài đặt vào Antigravity
 
-Sao chép toàn bộ thư mục `HVQYthesis/` vào thư mục global skills:
-- **Windows:** `%USERPROFILE%\.gemini\config\skills\HVQYthesis`
-- **macOS / Linux:** `~/.gemini/config/skills/HVQYthesis`
+Sao chép thư mục chứa `SKILL.md` vào thư mục skills và đặt tên thư mục là `hvqythesis`.
 
-Sau khi sao chép, khởi động lại hoặc mở hội thoại mới là Antigravity tự động nhận skill `HVQYthesis`.
+- **Windows:** `%USERPROFILE%\.gemini\config\skills\hvqythesis`
+- **macOS / Linux:** `~/.gemini/config/skills/hvqythesis`
+
+Sau khi sao chép, khởi động lại hoặc mở hội thoại mới là Antigravity tự động nhận skill `hvqythesis`.
 
 ## Ví dụ chạy nhanh dòng lệnh
 

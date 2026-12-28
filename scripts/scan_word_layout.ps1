@@ -6,7 +6,7 @@
 )
 <#
 .SYNOPSIS
-  Word COM layout checker & safe field updater for HVQYthesis (.docx only, NO PDF).
+  Word COM layout checker & safe field updater for hvqythesis (.docx only, NO PDF).
   - With -UpdateFields: updates TOC, TablesOfFigures, STYLEREF, SEQ, REF, PAGE while preserving EndNote ADDIN fields (Type 81).
   - Scans EVERY multi-line (>= 2 rendered lines) main-body paragraph (StoryType = 1, excluding tables)
     regardless of total character length, and flags any paragraph ending with a short runt line

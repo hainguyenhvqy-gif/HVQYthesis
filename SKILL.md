@@ -1,5 +1,5 @@
 ---
-name: HVQYthesis
+name: hvqythesis
 description: >-
   Soạn thảo, tạo mẫu Word (.docx), thẩm định hình thức và chuẩn hóa trích dẫn/tài liệu
   tham khảo cho Luận văn Bác sĩ Nội trú (BSNT) theo đúng Phụ lục V ban hành kèm Quyết định
