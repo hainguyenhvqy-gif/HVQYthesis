@@ -7,6 +7,8 @@ description: >-
   khung/mẫu luận văn HVQY, kiểm tra lỗi trình bày (.docx/.pdf/.md), rà soát bố cục chương,
   số trang, lề, phông chữ, bảng biểu, danh mục viết tắt, trang bìa/phụ bìa/gáy/lời cam đoan,
   chuẩn hóa danh mục TLTK chuẩn HVQY, hoặc lập Đơn xin đăng ký dự thi BSNT (Phụ lục IV).
+  Hỗ trợ biên tập văn phong khoa học y học và đối chiếu Anh–Việt cho đề cương,
+  luận văn và bài báo y học.
 ---
 
 # Quy chuẩn Hình thức Luận văn Bác sĩ Nội trú — Học viện Quân y
@@ -18,6 +20,7 @@ Căn cứ **Phụ lục V — Hình thức luận văn** (và **Phụ lục IV �
 - [Quy định trích dẫn và 7 định dạng Tài liệu tham khảo (a → g)](./references/quy-dinh-trich-dan-tltk.md)
 - [Mẫu trang bìa, phụ bìa, gáy, lời cam đoan, mục lục, danh mục](./references/mau-cac-trang-dau.md)
 - [Phụ lục IV — Đơn xin đăng ký dự thi BSNT HVQY](./references/phu-luc-iv-don-du-thi.md)
+- [72 quy tắc biên tập y học Anh–Việt](./references/quy-tac-bien-tap-y-hoc-en-vi.md) dùng khi soạn hoặc rà nội dung theo Quy trình 4.
 
 ---
 
@@ -92,6 +95,16 @@ Khi người dùng gửi danh sách bài báo/sách/BibTeX hoặc một chương
 3. Chuyển toàn bộ cụm trích dẫn gộp (`[1-3]`, `[1, 2]`, `(1,2)`) thành chuẩn HVQY (`[1], [2], [3]`).
 4. Loại bỏ mọi học hàm, học vị, cấp bậc, chức vụ khỏi thông tin tác giả.
 5. Chạy `check_citations.py` trên tệp đầu ra để xác nhận 0 lỗi bắt buộc và khớp 1–1 hai chiều.
+
+### Quy trình 4. Biên tập văn phong khoa học y học Anh–Việt
+
+Áp dụng khi người dùng yêu cầu soạn, biên tập văn phong hoặc đối chiếu bản dịch đề cương, luận văn hay bài báo y học. Đọc [72 quy tắc biên tập y học Anh–Việt](./references/quy-tac-bien-tap-y-hoc-en-vi.md) theo nhóm liên quan. Tra A–F cho văn phong, G–H cho từng ngôn ngữ và I–L cho số liệu, suy luận, xét nghiệm, dự báo, nguồn và dịch thuật. Dùng các bảng tra để tìm chỗ cần đọc kỹ trong ngữ cảnh.
+
+1. Ghi lại dữ kiện phải giữ trước khi sửa. Đối chiếu thiết kế, quần thể, đơn vị phân tích, mẫu số, nhóm tham chiếu, thời điểm, kết cục, số liệu, đơn vị đo, mức độ bất định và phạm vi phủ định với bản thảo và các nguồn được cung cấp.
+2. Chọn **Lược**, **Sửa**, **Giữ** hoặc **Xác minh** cho từng chỗ. Lược phần thừa nếu ý khoa học còn nguyên. Sửa cách diễn đạt khi đã rõ ý. Giữ thuật ngữ chuyên môn, điều kiện giới hạn và giọng tác giả. Nếu thay đổi có thể làm sai số liệu, nguồn hoặc mức độ khẳng định, giữ câu đang chờ xác minh trong bản làm việc và ghi rõ câu hỏi. Chỉ nhận xét những gì có thể kiểm tra từ tài liệu hiện có.
+3. Đọc lại mạch lập luận, nhất là tóm tắt và kết luận. Đối chiếu cách diễn đạt về liên quan, nhân quả, dự báo và chẩn đoán với thiết kế và kết quả. Với bản song ngữ, so từng mệnh đề và kiểm tra độ khớp giữa thân bài, bảng, hình và chú thích. Chú ý dấu thập phân, ngưỡng, hiện mắc và mới mắc.
+4. Giữ quy cách, trích dẫn và trường Word theo yêu cầu của tài liệu. Với đề cương và luận văn HVQY, áp dụng quy định trình bày và trích dẫn của skill. Với bài gửi tạp chí, theo hướng dẫn của tạp chí và kiểm tra yêu cầu khai báo AI khi có áp dụng. Số liệu ví dụ, chú thích biên tập và danh mục nguồn trong bộ quy tắc chỉ phục vụ tra cứu.
+5. Trả bản chỉnh theo phạm vi và định dạng người dùng yêu cầu, kèm các điểm còn chờ xác minh. Khi cần báo cáo chi tiết, ghi vị trí, mã quy tắc, quyết định và lý do. Dùng phiếu kiểm trong tài liệu tham chiếu khi rà toàn bản thảo. Giới hạn nhận xét ở văn phong, nội dung và căn cứ khoa học, tránh suy đoán tác giả có dùng AI.
 
 ---
 

@@ -14,6 +14,7 @@ Skill dành cho AI Agent (Antigravity, Claude Code, Codex, Gemini CLI...) hỗ t
   - Tạo sơ đồ nghiên cứu đen–trắng bằng Word DrawingML vuông góc 90° chỉnh sửa trực tiếp (không chèn ảnh tĩnh).
 - **Kiểm định tự động toàn diện (`audit_docx.py`, `check_citations.py`, `scan_word_layout.ps1`):**
   - Kiểm tra khổ A4, lề `3,0 / 3,0 / 3,5 / 2,0 cm`, số trang giữa đầu trang, rò rỉ Theme/Style, bảng biểu (nền trắng, không bôi đậm cột dữ liệu), in đậm rải rác trong văn xuôi, 7 quy tắc viết tắt chuẩn y khoa, liên kết chéo chưa gắn trường `REF`, trích dẫn `[1], [2]` đối khớp 1–1 và quét dòng cuối đoạn bị cụt 1–2 chữ (bảo toàn trường trích dẫn EndNote sống).
+- **Biên tập y học Anh–Việt** theo [72 quy tắc](./references/quy-tac-bien-tap-y-hoc-en-vi.md) về văn phong, diễn giải số liệu, giới hạn suy luận và đối chiếu bản dịch.
 
 ## Cấu trúc thư mục
 
@@ -26,7 +27,8 @@ HVQYthesis/
 │   ├── quy-dinh-trinh-bay.md          # Quy chuẩn hình thức, Styles, bảng, sơ đồ, công thức, viết tắt
 │   ├── quy-dinh-trich-dan-tltk.md     # Quy định trích dẫn & 7 định dạng TLTK (a -> g)
 │   ├── mau-cac-trang-dau.md           # Mẫu bìa, phụ bìa, gáy, lời cam đoan, mục lục, danh mục
-│   └── phu-luc-iv-don-du-thi.md       # Mẫu Đơn xin đăng ký dự thi BSNT
+│   ├── phu-luc-iv-don-du-thi.md       # Mẫu Đơn xin đăng ký dự thi BSNT
+│   └── quy-tac-bien-tap-y-hoc-en-vi.md # 72 quy tắc biên tập y học Anh–Việt
 └── scripts/
     ├── generate_template.py           # Tạo tệp mẫu luận văn .docx chuẩn HVQY (PA1/PA2)
     ├── audit_docx.py                  # Thẩm định hình thức .docx (+ tùy chọn --pdf)
